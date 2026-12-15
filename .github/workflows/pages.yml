@@ -1,0 +1,40 @@
+name: Strona
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sprawdź, że materiały są zaszyfrowane
+        run: |
+          test -s site/spis.enc
+          test "$(head -c 4 site/spis.enc)" = "EBS1"
+          test ! -e site/media
+          test ! -e site/serce
+          # poza folderem d/ nie ma nagrań ani danych
+          test -z "$(find site -type f \( -name '*.mp4' -o -name '*.webm' -o -name '*.bin' -o -name '*.gz' -o -name '*.jsonl' \) -print -quit)"
+          # w d/ są tylko pliki o nazwach z 32 znaków szesnastkowych (zaszyfrowane)
+          test -z "$(ls site/d | grep -vE '^[0-9a-f]{32}$' | head -1)"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
