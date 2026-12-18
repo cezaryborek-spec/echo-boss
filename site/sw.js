@@ -1,11 +1,11 @@
-// Echo Boss: praca bez internetu i odszyfrowywanie materialow.
+// Kardio Boss: praca bez internetu i odszyfrowywanie materialow.
 // Powloka (strona, skrypty, ikony) zapisuje sie sama przy instalacji.
 // Materialy (serce, petle) zapisuje strona na zyczenie uzytkownika: patrz src/offline.ts.
 // W wersji zaszyfrowanej (GitHub) materialy leza na serwerze jako zaszyfrowane pliki d/<nazwa>:
 // ten plik odszyfrowuje je w locie kluczem, ktory strona zapisala po podaniu hasla (src/szyfr.ts).
-// 83ad79bcab86 i tak sa podmieniane przy budowaniu (vite.config.ts), wiec kazda nowa wersja gry to nowy plik.
+// 32d561dbe568 i tak sa podmieniane przy budowaniu (vite.config.ts), wiec kazda nowa wersja gry to nowy plik.
 
-const WERSJA = '83ad79bcab86'
+const WERSJA = '32d561dbe568'
 const SZYFR = 'tak' === 'tak'
 const POWLOKA = 'echoboss-powloka-' + WERSJA
 // Folder gry na serwerze: "/" na komputerze, "/echo-boss/" na GitHubie. Sciezki w spisach sa liczone od tego folderu.
