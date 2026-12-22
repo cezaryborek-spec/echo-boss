@@ -3,9 +3,9 @@
 // Materialy (serce, petle) zapisuje strona na zyczenie uzytkownika: patrz src/offline.ts.
 // W wersji zaszyfrowanej (GitHub) materialy leza na serwerze jako zaszyfrowane pliki d/<nazwa>:
 // ten plik odszyfrowuje je w locie kluczem, ktory strona zapisala po podaniu hasla (src/szyfr.ts).
-// 96f6af6dfd89 i tak sa podmieniane przy budowaniu (vite.config.ts), wiec kazda nowa wersja gry to nowy plik.
+// f64ad3c7b252 i tak sa podmieniane przy budowaniu (vite.config.ts), wiec kazda nowa wersja gry to nowy plik.
 
-const WERSJA = '96f6af6dfd89'
+const WERSJA = 'f64ad3c7b252'
 const SZYFR = 'tak' === 'tak'
 const POWLOKA = 'echoboss-powloka-' + WERSJA
 // Folder gry na serwerze: "/" na komputerze, "/echo-boss/" na GitHubie. Sciezki w spisach sa liczone od tego folderu.
