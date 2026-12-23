@@ -1,1 +1,0 @@
-export{y as default}from"./App-CKg6gds4.js";
