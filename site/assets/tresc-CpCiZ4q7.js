@@ -1,1 +1,0 @@
-export{H as sprawdzTresc}from"./App-CtYvJSeU.js";
