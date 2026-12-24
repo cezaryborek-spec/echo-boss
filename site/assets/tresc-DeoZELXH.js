@@ -1,0 +1,1 @@
+export{V as sprawdzTresc}from"./App-DUGgx3S1.js";

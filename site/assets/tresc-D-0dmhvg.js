@@ -1,1 +1,0 @@
-export{V as sprawdzTresc}from"./App-Dz_-VfXa.js";
