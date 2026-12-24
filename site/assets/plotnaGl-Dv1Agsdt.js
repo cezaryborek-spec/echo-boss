@@ -1,1 +1,0 @@
-import{C as e}from"./index-htj1rQpp.js";var t=e();function n(){let[e,n]=(0,t.useState)(0),r=(0,t.useRef)(!1);return(0,t.useLayoutEffect)(()=>{r.current&&n(e=>e+1),r.current=!0},[]),e}var r=new WeakSet;export{r as n,n as t};

@@ -1,1 +1,0 @@
-export{X as sprawdzTresc}from"./App-BHA_4R8Q.js";
