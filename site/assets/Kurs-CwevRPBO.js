@@ -1,1 +1,0 @@
-export{k as default}from"./App-BzuUBj3C.js";
