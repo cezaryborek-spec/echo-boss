@@ -1,1 +1,0 @@
-export{W as sprawdzTresc}from"./App-CR5_bfK-.js";

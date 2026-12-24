@@ -1,0 +1,1 @@
+export{W as sprawdzTresc}from"./App-BcZBWH_v.js";
