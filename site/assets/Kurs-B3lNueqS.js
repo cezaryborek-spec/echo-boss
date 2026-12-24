@@ -1,1 +1,0 @@
-export{M as default}from"./App-Ba5QyqH2.js";
