@@ -1,1 +1,0 @@
-export{H as sprawdzTresc}from"./App-DX4tsdjS.js";
