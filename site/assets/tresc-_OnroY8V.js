@@ -1,1 +1,0 @@
-export{U as sprawdzTresc}from"./App-e48AXU1k.js";
