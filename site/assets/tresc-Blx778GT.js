@@ -1,1 +1,0 @@
-export{$ as sprawdzTresc}from"./App-Wt-8bO7y.js";
