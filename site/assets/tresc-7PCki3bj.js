@@ -1,0 +1,1 @@
+export{V as sprawdzTresc}from"./App-BVhvOzzl.js";
