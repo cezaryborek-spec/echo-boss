@@ -3,9 +3,9 @@
 // Materialy (serce, petle) zapisuje strona na zyczenie uzytkownika: patrz src/offline.ts.
 // W wersji zaszyfrowanej (GitHub) materialy leza na serwerze jako zaszyfrowane pliki d/<nazwa>:
 // ten plik odszyfrowuje je w locie kluczem, ktory strona zapisala po podaniu hasla (src/szyfr.ts).
-// ea7fdeb87d73 i tak sa podmieniane przy budowaniu (vite.config.ts), wiec kazda nowa wersja gry to nowy plik.
+// b6a9436681ec i tak sa podmieniane przy budowaniu (vite.config.ts), wiec kazda nowa wersja gry to nowy plik.
 
-const WERSJA = 'ea7fdeb87d73'
+const WERSJA = 'b6a9436681ec'
 const SZYFR = 'tak' === 'tak'
 const POWLOKA = 'echoboss-powloka-' + WERSJA
 // Folder gry na serwerze: "/" na komputerze, "/echo-boss/" na GitHubie. Sciezki w spisach sa liczone od tego folderu.
@@ -138,8 +138,8 @@ function czytajKlucz() {
   })
 }
 
-async function wczytajSpis(klucz) {
-  const odp = await fetch(pelny('/spis.enc'), { cache: 'no-store' })
+async function wczytajSpis(klucz, omin = '') {
+  const odp = await fetch(pelny('/spis.enc') + omin, { cache: 'no-store' })
   if (!odp.ok) throw new Error(`spis: ${odp.status}`)
   const b = new Uint8Array(await odp.arrayBuffer())
   const spakowany = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(20, 32), additionalData: b.slice(0, 36) }, klucz, b.slice(36))
@@ -154,7 +154,7 @@ function plikJawny(klucz, nazwa, sciezka) {
   if (!plik) {
     plik = (async () => {
       const odp = await fetch(pelny('/d/' + nazwa))
-      if (!odp.ok) throw new Error(`${sciezka}: ${odp.status}`)
+      if (!odp.ok) throw Object.assign(new Error(`${sciezka}: ${odp.status}`), { kod: odp.status })
       const b = await odp.arrayBuffer()
       const jawne = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: new Uint8Array(b, 0, 12) }, klucz, new Uint8Array(b, 12))
       return new Blob([jawne], { type: typ(sciezka) })
@@ -196,7 +196,17 @@ async function odszyfrowany(zadanie, sciezka, swiezy) {
   try {
     dane = await plikJawny(klucz, wpis[2], sciezka)
   } catch (blad) {
-    return odmowa(blad)
+    if (!blad || blad.kod !== 404) return odmowa(blad)
+    // Pliku juz nie ma na stronie: w czasie gry weszla nowa wersja, a zmieniony material ma nowa nazwe.
+    // Nasz spis jest z chwili otwarcia gry, wiec bierzemy swiezy (dopisek omija kopie posrednie) i probujemy jeszcze raz.
+    try {
+      wpis = (await (spis = wczytajSpis(klucz, '?t=' + Date.now()))).get(sciezka)
+      if (!wpis) return new Response(null, { status: 404 })
+      dane = await plikJawny(klucz, wpis[2], sciezka)
+    } catch (drugi) {
+      spis = null
+      return odmowa(drugi)
+    }
   }
   const calosc = new Response(dane, {
     status: 200,
