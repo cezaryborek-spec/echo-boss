@@ -1,1 +1,0 @@
-export{V as sprawdzTresc}from"./App-C6WTSZT1.js";

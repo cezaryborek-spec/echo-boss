@@ -1,0 +1,1 @@
+export{H as sprawdzTresc}from"./App-BGXEBgpD.js";
