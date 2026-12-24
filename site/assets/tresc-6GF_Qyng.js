@@ -1,0 +1,1 @@
+export{Y as sprawdzTresc}from"./App-DidGpgF6.js";
