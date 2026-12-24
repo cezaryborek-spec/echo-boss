@@ -1,0 +1,1 @@
+export{V as sprawdzTresc}from"./App-BG_vd1KR.js";
