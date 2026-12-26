@@ -1,0 +1,1 @@
+import{ScenaPracowni as e}from"./Wejscie-CLFuUq4D.js";import{x as t}from"./index-DbPJZtPl.js";var n=t();function r({krok:t,naKoniec:r}){return(0,n.jsx)(`div`,{className:`kurs-pracownia`,"data-pracownia":t.pracownia,"data-scena-lekcji":t.scena,children:(0,n.jsx)(e,{nazwa:t.pracownia,scena:t.scena,naKoniec:r})})}export{r as default};
