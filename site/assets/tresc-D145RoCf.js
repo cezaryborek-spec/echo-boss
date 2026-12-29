@@ -1,1 +1,0 @@
-export{et as sprawdzTresc}from"./App-Cppk2Bro.js";

@@ -1,0 +1,1 @@
+export{et as sprawdzTresc}from"./App-tPZITCHW.js";
