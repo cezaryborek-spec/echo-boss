@@ -1,1 +1,0 @@
-export{M as default}from"./App-B7loM2_L.js";
