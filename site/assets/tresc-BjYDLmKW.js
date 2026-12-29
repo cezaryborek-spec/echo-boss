@@ -1,1 +1,0 @@
-export{at as sprawdzTresc}from"./App-DZA_sHVi.js";

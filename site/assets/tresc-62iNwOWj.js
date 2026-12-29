@@ -1,0 +1,1 @@
+export{at as sprawdzTresc}from"./App-B7loM2_L.js";
