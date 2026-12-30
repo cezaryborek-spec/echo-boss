@@ -1,1 +1,0 @@
-import{Vt as e}from"./App-BLaFIuFz.js";import{E as t}from"./index-Bh8Z7B8Q.js";var n=t();function r({kat:t}){let[r,i]=e(t,10);return(0,n.jsxs)(`svg`,{viewBox:`-12 -2 24 14`,"aria-hidden":`true`,children:[(0,n.jsx)(`path`,{d:`M -10 0 A 10 10 0 0 0 10 0 Z`}),(0,n.jsx)(`line`,{x1:`0`,y1:`0`,x2:r,y2:i})]})}export{r as t};
