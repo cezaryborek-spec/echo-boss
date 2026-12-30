@@ -1,1 +1,0 @@
-export{wt as sprawdzTresc}from"./App-CgbfVFbl.js";
