@@ -1,0 +1,1 @@
+import{ct as e}from"./App-BLaFIuFz.js";import{Kamera as t,srednica as n}from"./nd11-1-przekroj-Bm3T-HLn.js";import{E as r}from"./index-Bh8Z7B8Q.js";var i=r(),a={kamera:{min:0,max:100,krok:5,start:0,suwak:[`Cofaj sondę`,`koniec tętnicy`,`początek`],Widok:({w:e})=>(0,i.jsx)(t,{w:e}),odczyt:t=>[{nazwa:`światło w tym plastrze`,wartosc:`${e(n(t))} mm`}]}};export{a as MODELE};
