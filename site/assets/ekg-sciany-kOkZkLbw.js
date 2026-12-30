@@ -1,0 +1,1 @@
+import{Przeciek as e}from"./ekg-sciany-DGbmBBqH.js";import{E as t}from"./index-k7DBR3Kb.js";var n=t(),r={przeciek:{min:0,max:180,krok:5,start:60,suwak:[`Miejsce kamery`,`pod sercem`,`nad sercem`],Widok:({w:t})=>(0,n.jsx)(e,{droga:t}),odczyt:e=>[{nazwa:`odcinek ST`,wartosc:Math.cos(e*Math.PI/180)>.22?`w górę`:Math.cos(e*Math.PI/180)<-.22?`w dół`:`na linii`}]}};export{r as MODELE};

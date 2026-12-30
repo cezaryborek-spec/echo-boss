@@ -1,1 +1,0 @@
-import{ScianyRysunek as e,porcja as t}from"./na12-2-crt-Dc5bAat2.js";import{E as n}from"./index-BG0uJefz.js";var r=n(),i={sciany:{min:0,max:100,krok:5,start:50,suwak:[`Spóźnienie ściany bocznej`,`razem`,`osobno`],Widok:({w:t})=>(0,r.jsx)(e,{spoznienie:t/100}),odczyt:e=>[{nazwa:`porcja krwi`,wartosc:t(e/100)>.9?`duża`:t(e/100)>.45?`średnia`:`mała`}]}};export{i as MODELE};
