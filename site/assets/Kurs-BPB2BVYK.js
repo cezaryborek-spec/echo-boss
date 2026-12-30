@@ -1,0 +1,1 @@
+export{M as default}from"./App-BMv-20TM.js";

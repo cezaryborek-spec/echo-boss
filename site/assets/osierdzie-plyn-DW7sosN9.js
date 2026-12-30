@@ -1,0 +1,1 @@
+import{TempoRysunek as e}from"./osierdzie-plyn-CBNlcRUJ.js";var t={tempo:{min:0,max:10,krok:1,start:5,suwak:[`Jak szybko zbiera się płyn`,`miesiącami`,`w godzinę`],Widok:e,odczyt:e=>[{nazwa:`worek`,wartosc:e<=2?`rozciągnięty`:e>=8?`ciasny`:`trochę rozciągnięty`},{nazwa:`serce`,wartosc:e<=2?`ma miejsce`:e>=8?`ściśnięte`:`ma mniej miejsca`}]}};export{t as MODELE};
