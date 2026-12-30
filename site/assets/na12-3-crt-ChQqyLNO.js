@@ -1,1 +1,0 @@
-import{WyscigRysunek as e}from"./na12-3-crt-BypCGO-j.js";import{O as t}from"./index-C10F6vP2.js";var n=t(),r={wyscig:{min:80,max:300,krok:10,start:250,suwak:[`Ile czeka urządzenie`,`krótko`,`długo`],Widok:({w:t})=>(0,n.jsx)(e,{czekanie:t}),odczyt:e=>[{nazwa:`czekanie`,wartosc:`${e} ms`},{nazwa:`pierwszy`,wartosc:e<200?`impuls`:`własny prąd`}]}};export{r as MODELE};

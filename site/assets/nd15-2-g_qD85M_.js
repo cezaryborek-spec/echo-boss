@@ -1,1 +1,0 @@
-import{Zdjecie as e}from"./nd15-2-CajLDbRQ.js";import{O as t}from"./index-C10F6vP2.js";var n=t(),r={zdjecie:{min:0,max:10,krok:1,start:5,suwak:[`jak szybko się rusza`,`stoi`,`pędzi`],Widok:({w:t})=>(0,n.jsx)(e,{ruch:t}),odczyt:e=>[{nazwa:`obraz`,wartosc:e===0?`ostry`:e<5?`prawie ostry`:`rozmazany`}]}};export{r as MODELE};
